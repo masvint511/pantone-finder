@@ -1,2 +1,2 @@
-# pantone-finder
+# index
 index
